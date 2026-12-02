@@ -75,5 +75,4 @@ Cada workflow documenta en sus comentarios los secrets que necesita.
 
 ## Estado
 
-En construcción por sprints (ver [`docs/ROADMAP.md`](docs/ROADMAP.md)). Sprint actual:
-**S-0** — cimientos e infraestructura, sin lógica de negocio.
+En producción ;)
